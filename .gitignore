@@ -1,0 +1,12 @@
+# Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Project specific: ignore generated/temporary files in workspace
+workspace/incoming/*
+!workspace/incoming/.gitkeep
+workspace/archive/*
+!workspace/archive/.gitkeep
+workspace/automation_log.txt
